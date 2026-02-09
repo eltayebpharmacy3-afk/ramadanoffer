@@ -6,10 +6,10 @@
     <title>مسابقه صيدليه الطيب</title>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
-
+       الالوان
 :root { 
     --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
-شفافيه
+    /* تم تقليل الرقم هنا لزيادة الشفافية */
     --glass-bg: rgba(255, 255, 255, 0.75); 
     --text-color: #333; 
     --primary-color: #667eea; 
@@ -21,7 +21,7 @@
         
         body { 
             font-family: 'Cairo', sans-serif; 
-صوره 
+            /* اضافه خلفيه  */
             background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
                               url('https://i.ibb.co/ynXZwgGD/ramdan-kareem-facebook-post-ver-1.png'); 
             background-size: cover;
@@ -57,7 +57,7 @@
 
         .logo-img { width: 90px; height: 90px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 4px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
 
-الازرار 
+        /* --- الازرار --- */
         .btn { 
             display: block; width: 100%; padding: 14px; border: none; border-radius: 12px; 
             font-family: 'Cairo', sans-serif; font-size: 1rem; font-weight: 700; 
@@ -240,7 +240,7 @@
         }
 
         async function submitToSheet() {
-التحقق من الحقول مليانه ولا لا 
+            // التحقق من الحقول المطلوبة
             if (currentClientType === 'new') {
                 if(!document.getElementById('user-name').value || !document.getElementById('user-phone').value) {
                     alert("من فضلك أكمل الاسم ورقم الهاتف");
