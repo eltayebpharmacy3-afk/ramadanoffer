@@ -3,42 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مسابقه صيدليه الطيب</title>
+    <title>مسابقة رمضانك طيب </title>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
-       الالوان
+        /* --- التصميم والألوان الأصيلة --- */
 :root { 
     --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
     /* تم تقليل الرقم هنا لزيادة الشفافية */
     --glass-bg: rgba(255, 255, 255, 0.75); 
     --text-color: #333; 
-    --primary-color: #667eea; 
-    --success-color: #00b09b; 
-    --shadow-lg: 0 15px 35px rgba(0,0,0,0.3);
+    --primary-color: #d91f26; 
+    --success-color: #d91f26; 
+
         }
         
         * { box-sizing: border-box; margin: 0; padding: 0; outline: none; }
         
         body { 
             font-family: 'Cairo', sans-serif; 
-            /* اضافه خلفيه  */
-            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
-                              url('https://i.ibb.co/ynXZwgGD/ramdan-kareem-facebook-post-ver-1.png'); 
+            /* إضافة صورة الخلفية مع طبقة تعتيم */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.0), rgba(0, 0, 0, 0.0)), 
+                              url('https://i.ibb.co/v6nztrJx/Whats-App-Image-2026-02-15-at-1-48-52-PM.jpg'); 
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
             min-height: 100vh; 
             color: var(--text-color); 
-            display: flex; 
+            display: flex; يي
             justify-content: center; 
             align-items: center; 
             padding: 20px; 
         }
-
+		
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* بيوسط المحتوى بالعرض */
+    align-items: center;     /* بيوسط المحتوى بالطول */
+    min-height: 100vh;       /* بيخلي طول الصفحة بعرض الشاشة عشان التوسيط يظهر */
+    direction: rtl;          /* عشان النصوص العربية تكون مظبوطة */
+}
         .app-container { width: 100%; max-width: 500px; position: relative; }
         
         .card { 
-            background: var(--glass-bg); 
+            background: #ffffff;
             backdrop-filter: blur(12px); 
             border-radius: 25px; 
             padding: 30px; 
@@ -55,9 +64,9 @@
         h2 { font-size: 1.4rem; margin-bottom: 15px; color: #444; }
         p { color: #555; margin-bottom: 20px; font-size: 0.95rem; line-height: 1.6; }
 
-        .logo-img { width: 90px; height: 90px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 4px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .logo-img { width: 200px; height: 130px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 4px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
 
-        /* --- الازرار --- */
+        /* --- الأزرار والحقول --- */
         .btn { 
             display: block; width: 100%; padding: 14px; border: none; border-radius: 12px; 
             font-family: 'Cairo', sans-serif; font-size: 1rem; font-weight: 700; 
@@ -105,6 +114,7 @@
         @keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
     </style>
 </head>
+
 <body>
 
     <div id="loading-overlay" class="hidden">
@@ -115,9 +125,9 @@
     <div class="app-container">
         
         <section id="start-screen" class="card">
-            <img src="https://picsum.photos/seed/pharmacy/150/150.jpg" alt="Logo" class="logo-img">
-            <h1>مسابقه صيدليه الطيب</h1>
-            <p>المسابقه الرمضانيه<br>اختبر معلوماتك واربح جوائز قيمة</p>
+            <img src="https://i.ibb.co/Z1NFmxKZ/LOGO-TAYEB-1.png" alt="Logo" class="logo-img">
+            <h1>مسابقة رمضانك طيب</h1>
+            <p>              <br>اختبر معلوماتك واربح جوائز قيمة</p>
             <button class="btn btn-primary" onclick="loadQuizData()">ابدأ المسابقة الآن</button>
         </section>
 
@@ -131,7 +141,7 @@
         </section>
 
         <section id="client-selection" class="card hidden">
-            <h2 style="color: var(--success-color);">السوال الاخير </h2>
+            <h2 style="color: var(--success-color);">السؤال الأخير </h2>
             <p>قم باختيار طريقة التسجيل لحفظ النتيجة:</p>
             <div class="selection-grid">
                 <div class="select-card" onclick="showRegistration('new')">
